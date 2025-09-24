@@ -1,19 +1,19 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Hiba\\Music\\Series4\\",
+  "WorkspaceRootPath": "C:\\My Projects\\Series4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AD126193-9A96-451B-8309-8D70B963AAE4}|Series4.vcxproj|C:\\Users\\Hiba\\Music\\Series4\\Series4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{AD126193-9A96-451B-8309-8D70B963AAE4}|Series4.vcxproj|C:\\My Projects\\Series4\\Series4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{AD126193-9A96-451B-8309-8D70B963AAE4}|Series4.vcxproj|solutionrelative:Series4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
     {
-      "Orientation": 1,
+      "Orientation": 0,
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 298,
+          "DockedWidth": 200,
           "SelectedChildIndex": 6,
           "Children": [
             {
@@ -38,25 +38,25 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Series4.cpp",
-              "DocumentMoniker": "C:\\Users\\Hiba\\Music\\Series4\\Series4.cpp",
+              "DocumentMoniker": "C:\\My Projects\\Series4\\Series4.cpp",
               "RelativeDocumentMoniker": "Series4.cpp",
-              "ToolTip": "C:\\Users\\Hiba\\Music\\Series4\\Series4.cpp",
+              "ToolTip": "C:\\My Projects\\Series4\\Series4.cpp",
               "RelativeToolTip": "Series4.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAkwAYBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-09-21T12:52:00.637Z",
+              "WhenOpened": "2025-09-24T09:06:48.019Z",
               "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedHeight": 102,
+          "DockedWidth": 352,
           "SelectedChildIndex": -1,
           "Children": [
             {
