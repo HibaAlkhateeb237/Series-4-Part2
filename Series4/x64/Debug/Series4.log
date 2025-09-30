@@ -1,0 +1,4 @@
+﻿  Series4.cpp
+C:\My Projects\Series4\Series4.cpp(787,19): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\My Projects\Series4\Series4.cpp(792,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Series4.vcxproj -> C:\My Projects\Series4\x64\Debug\Series4.exe
